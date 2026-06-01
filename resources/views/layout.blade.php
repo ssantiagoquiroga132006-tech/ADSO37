@@ -11,7 +11,7 @@
 <body>
     <div class="container">
     <a href="({ url('/) }}">Inicio</a>
-    <a href="{{ url(categorias') }}">Categorias</a>
+    <a href="{{ url('categorias') }}">Categorias</a>
     @yield('content')
     </div>
     
